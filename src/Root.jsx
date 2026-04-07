@@ -5,6 +5,7 @@ import { BankrollTracker } from './BankrollTracker';
 import { BankrollGraphic } from './BankrollGraphic';
 import { CasinoSession } from './CasinoSession';
 import { CasinoTimeline } from './CasinoTimeline';
+import { PokerCardDemo } from './PokerCardDemo'; // 👈 Наш новый компонент
 
 export const RemotionRoot = () => {
   return (
@@ -56,6 +57,16 @@ export const RemotionRoot = () => {
         fps={30}
         width={1080}
         height={1920}
+      />
+      
+      {/* 👇 Добавляем наше демо */}
+      <Composition
+        id="PokerCardDemo"
+        component={PokerCardDemo}
+        durationInFrames={150}
+        fps={30}
+        width={1920}
+        height={1080}
       />
     </>
   );

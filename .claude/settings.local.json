@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls c:/remotion-projects/*.mp4)",
+      "Bash(ffprobe -v quiet -print_format json -show_streams c:/remotion-projects/public/PokerMeme.mp4)",
+      "Bash(python -c \"import json,sys; d=json.load\\(sys.stdin\\); v=[s for s in d['streams'] if s['codec_type']=='video'][0]; print\\('duration:', v.get\\('duration'\\), 'size:', v['width'],'x',v['height']\\)\")",
+      "Bash(npx tsc:*)",
+      "Bash(npm install:*)",
+      "Bash(npm run:*)"
+    ]
+  }
+}
